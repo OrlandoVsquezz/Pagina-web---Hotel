@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Vista De Mar</title>
+
+    <!-- Boostrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-dark fixed-top" style="padding: 15px;">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Hotel Vista De Mar</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Hotel Vista De Mar</h5>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">  Inicio
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Habitaciones</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Galeria</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Reservaciones</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contactos</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Servicios
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-dark">
+                    <li><a class="dropdown-item" href="#">Cocina</a></li>
+                    <li><a class="dropdown-item" href="#">Paquetes</a></li>
+                </li>
+              </ul>
+              <form class="d-flex mt-3" role="search">
+                <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search"/>
+                <button class="btn btn-success" type="submit">Buscar</button>
+              </form>
+            </div>
+          </div>
+        </div>
+    </nav>
+
+    <!-- Carrusel -->
+
+    <div id="carouselExampleDark" class="carousel carousel-dark slide">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="10000">
+            <img src="img/Piscina.jpg" class="d-block w-100" alt="..." style="height: 750px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>El Corazón del Hotel</h5>
+              <p>Nuestra piscina infinita es el lugar donde el cielo se funde con el descanso. Sumérgete en la serenidad que mereces.</p>
+              <button type="button" class="btn btn-primary">Reserva ahora</button>
+            </div>
+          </div>
+          <div class="carousel-item" data-bs-interval="2000">
+            <img src="img/habitaciones2.jpg" class="d-block w-100" alt="..." style="height: 750px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Momentos que Conectan</h5>
+              <p>Desde cócteles de autor en nuestro bar al aire libre hasta terrazas con brisa marina. Aquí, cada rincón cuenta una historia.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/campo.jpg" class="d-block w-100" alt="..." style="height: 750px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Despierta con la mejor vista.</h5>
+              <p>Confort moderno y ventanales que dejan entrar el paraíso. Tu descanso es nuestra mayor prioridad.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- Titulo -->
+
+    <div style="text-align: center; margin-top: 70px;">
+        <h3>Nuestras habitaciones</h3>
+    </div>
+
+    <!-- Cards -->
+    <div class="row row-cols-1 row-cols-md-3 g-4" style="margin: 10px;">
+        <div class="col">
+          <div class="card h-100" style="margin: 50px;">
+            <img src="img/habitacion4.jpg" class="card-img-top" alt="..." style="height: 350px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title">Habitación Doble Deluxe</h5>
+              <p class="card-text">Diseñada para quienes viajan acompañados. Este espacio cuenta con dos amplias camas matrimoniales, un escritorio funcional y un moderno rincón de lectura junto al ventanal. Un equilibrio perfecto entre trabajo y descanso.</p>
+              <p style="color: gray;">Precio: Desde $145 USD / noche.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100" style="margin: 50px;">
+            <img src="img/habitacion2.png" class="card-img-top" alt="..." style="height: 350px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title">Junior Suite Vista al Mar</h5>
+              <p class="card-text">Nuestra habitación más exclusiva. Disfruta de una cama King Size con ropa de cama premium, una zona de estar integrada con sofá y una iluminación cálida que crea un ambiente íntimo y sofisticado. El refugio perfecto para una escapada inolvidable.</p>
+              <p style="color: gray;">Precio: Desde $210 USD / noche.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100" style="margin: 50px;">
+            <img src="img/habitacion1.jpg" class="card-img-top" alt="..." style="height: 350px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title">Triple Familiar Superior</h5>
+              <p class="card-text">Amplitud y luz natural en cada rincón. Equipada con tres camas individuales y acceso directo a un balcón privado para disfrutar de la brisa marina. Ideal para grupos que buscan comodidad y un ambiente fresco y vibrante..</p>
+              <p style="color: gray;">Precio: Desde $175 USD / noche.</p>
+            </div>
+          </div>
+        </div>
+    </div>
+
+    <!-- Titulo -->
+
+    <div style="text-align: center; margin-top: 120px;">
+        <h3>Nuestros servicios</h3>
+    </div>
+
+    <!-- Servicios -->
+
+    <div class="row row-cols-1 row-cols-md-3 g-4" style="margin: 10px;">
+        <div class="col">
+          <div class="card h-60 border-success" style="margin: 50px;">
+            <img src="img/transporte.png" class="card-img-top" alt="..." style="height: 400px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title" style="text-align: center;">Servicios de transporte</h5>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-60 border-success" style="margin: 50px;">
+            <img src="img/wifi.webp" class="card-img-top" alt="..." style="height: 400px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title">Internet gratis</h5>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-60 border-success" style="margin: 50px;">
+            <img src="img/comida.webp" class="card-img-top" alt="..." style="height: 400px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title">Servicios de comida</h5>
+
+            </div>
+          </div>
+        </div>
+    </div>
+
+    <!-- Titulo -->
+
+    <div style="text-align: center; margin-top: 80px;">
+        <h3>Opiniones</h3>
+   </div>
+
+   <!-- Testimonios -->
+  
+
+
+    <!-- Boostrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</body>
+</html>
